@@ -1,1 +1,1 @@
-                               THE WORLD FIRST MOST CHEAPEST AND ACCURATE APP IN MARKET FOR CALORIES TRACKER                    
+                               THE WORLD FIRST MOST CHEAPEST AND ACCURATE APP IN MARKET FOR CALORIES TRACKER                   
